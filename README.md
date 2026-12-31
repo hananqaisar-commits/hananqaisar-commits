@@ -1,230 +1,89 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:11ADF7,100:0d1117&height=200&section=header&text=Hi%2C%20I%27m%20Hanan%20Qaisar&fontColor=ffffff&fontSize=40&fontAlign=35&fontAlignY=44&desc=Software%20Engineer%20%7C%20Cybersecurity%20Enthusiast&descAlign=35&descAlignY=63&descSize=16&descColor=11ADF7" width="100%" alt="header"/>
-
-<table width="100%" border="0" cellpadding="6" cellspacing="0">
-  <tr>
-    <td align="left" valign="middle" width="60%">
-      &nbsp;&nbsp;&nbsp;
-      <a href="https://git.io/typing-svg">
-        <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=11ADF7&width=500&lines=Software+Engineering+Student;Cybersecurity+Enthusiast;Exploring+Networks;" alt="Typing SVG" />
-      </a>
-    </td>
-    <td align="right" valign="middle" width="40%">
-      <img src="./shrug.svg" width="360" height="60" style="vertical-align:middle"/>
-    </td>
-  </tr>
-</table>
-
-<p align="left">
-  <img src="https://img.shields.io/github/followers/hananqaisar-commits?style=flat-square&logo=github&labelColor=0d1117&color=11ADF7&label=Followers"/>&nbsp;
-  <img src="https://img.shields.io/github/stars/hananqaisar-commits?style=flat-square&logo=github&labelColor=0d1117&color=11ADF7&label=Stars"/>&nbsp;
-  <img src="https://komarev.com/ghpvc/?username=hananqaisar-commits&style=flat-square&color=11ADF7&label=Profile+Views"/>
-</p>
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/hanan-qaisar-22b0b6368/"><img src="https://img.shields.io/badge/LinkedIn-Hanan%20Qaisar-0A66C2?logo=linkedin&logoColor=white&style=flat-square"/></a>&nbsp;
-  <a href="https://x.com/hanan_qa316"><img src="https://img.shields.io/badge/X-@hanan_qa316-000000?logo=x&logoColor=white&style=flat-square"/></a>&nbsp;
-  <a href="mailto:hananqaisar316@gmail.com"><img src="https://img.shields.io/badge/Email-hanan%40student.comsats.lhr.pk-1f6feb?logo=gmail&logoColor=white&style=flat-square"/></a>&nbsp;
-  <a href="https://www.instagram.com/hanan.qaisar?igsh=YTVwb2cwNG44aXp5"><img src="https://img.shields.io/badge/Insta-@hanan_qaisar-E4405F?logo=instagram&logoColor=white&style=flat-square"/></a>&nbsp;
-  <a href="https://www.fiverr.com/hananqaisar316/buying?source=avatar_menu_profile"><img src="https://img.shields.io/badge/Fiverr-hananqaisar316-1DBF73?logo=fiverr&logoColor=white&style=flat-square"/></a>
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=11ADF7&height=2" width="100%"/>
-
-<br>
-
-## <picture><img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width="50px"></picture> About me
-
-<picture><img align="right" height="220rem" alt="GIF" src="https://media.tenor.com/GfSX-u7VGM4AAAAC/coding.gif"/></picture>
-
-<br><br>
-
-- I think networking is where the real magic happens
-- I don't just use the internet, I try to understand it
-
-<br><br><br>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=11ADF7&height=2" width="100%"/>
-
-<br>
-
-## Skills
-
-<p align="left">
-  <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white"/>&nbsp;
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>&nbsp;
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>&nbsp;
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>&nbsp;
-  <img src="https://img.shields.io/badge/Kali%20Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white"/>&nbsp;
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
-</p>
-
-<br>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=11ADF7&height=2" width="100%"/>
-
-<br>
-
-<p align="left">
-  <a href="https://www.cprogramming.com/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" height="48" alt="C" title="C"/></a>&nbsp;
-  <a href="https://cplusplus.com/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" height="48" alt="C++" title="C++"/></a>&nbsp;
-  <a href="https://learn.microsoft.com/en-us/dotnet/csharp/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" height="48" alt="C#" title="C#"/></a>&nbsp;
-  <a href="https://www.java.com/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" height="48" alt="Java" title="Java"/></a>&nbsp;
-  <a href="https://www.python.org/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="48" alt="Python" title="Python"/></a>
-</p>
-
-<p align="left">
-
-  <a href="https://www.w3.org/html/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" height="48" alt="HTML5" title="HTML5"/></a>&nbsp;
-  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" height="48" alt="CSS3" title="CSS3"/></a>
-</p>
-
-<p align="left">
-  <a href="https://www.postgresql.org/" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg"
-         height="48" alt="PostgreSQL" title="PostgreSQL"/>
-  </a>
-
-  <a href="https://www.microsoft.com/en-us/sql-server/" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg"
-         height="48" alt="SQL Server" title="SQL Server"/>
-  </a>
-</p>
-
-<p align="left">
-  <a href="https://www.kali.org/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kalilinux/kalilinux-original.svg" height="48" alt="Kali Linux" title="Kali Linux"/></a>&nbsp;
-  <a href="https://www.wireshark.org/" target="_blank"><img src="https://cdn.simpleicons.org/wireshark/1679A7" height="48" alt="Wireshark" title="Wireshark"/></a>&nbsp;
-  <a href="https://nmap.org/" target="_blank"><img src="https://img.icons8.com/color/48/nmap.png" height="48" alt="Nmap" title="Nmap"/></a>&nbsp;
-  <a href="https://www.cisco.com/" target="_blank"><img src="https://cdn.simpleicons.org/cisco/1BA0D7" height="48" alt="Cisco" title="Cisco"/></a>
-</p>
-
-<p align="left">
-  <a href="https://www.gnu.org/software/bash/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bash/bash-original.svg" height="48" alt="Bash" title="Bash"/></a>&nbsp;
-  <a href="https://www.linux.org/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" height="48" alt="Linux" title="Linux"/></a>&nbsp;
-  <a href="https://www.docker.com/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" height="48" alt="Docker" title="Docker"/></a>&nbsp;
-  <a href="https://git-scm.com/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" height="48" alt="Git" title="Git"/></a>&nbsp;
-  <a href="https://github.com/hananqaisar-commits" target="_blank">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/ffffff">
-      <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/github/181717">
-      <img src="https://cdn.simpleicons.org/github/181717" height="48" alt="GitHub" title="GitHub"/>
-    </picture>
-  </a>
-  <br>
-  <a href="https://code.visualstudio.com/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" height="48" alt="VS Code" title="VS Code"/></a>&nbsp;
-  <a href="https://www.vim.org/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vim/vim-original.svg" height="48" alt="Vim" title="Vim"/></a>&nbsp;
-  <a href="https://www.nano-editor.org/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nano/nano-plain-wordmark.svg" height="48" alt="Nano" title="Nano"/></a>&nbsp;
-  <a href="https://www.sublimetext.com/" target="_blank"><img src="https://cdn.simpleicons.org/sublimetext/FF9800" height="48" alt="Sublime Text" title="Sublime Text"/></a>&nbsp;
-  <a href="https://www.jetbrains.com/idea/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/intellij/intellij-original.svg" height="48" alt="IntelliJ IDEA" title="IntelliJ IDEA"/></a>&nbsp;
-  <a href="https://www.jetbrains.com/pycharm/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pycharm/pycharm-original.svg" height="48" alt="PyCharm" title="PyCharm"/></a>
-</p>
-<img src="https://capsule-render.vercel.app/api?type=rect&color=11ADF7&height=2" width="100%"/>
-
-<br>
-
-## 🎓 Education
-
-<table border="0" cellspacing="0" cellpadding="16">
-  <tr>
-    <td align="center" width="120">
-      <img src="https://www.comsats.edu.pk/images/logo.png" width="90" alt="COMSATS University Islamabad"/>
-    </td>
-    <td>
-      <strong>BS Software Engineering</strong><br/>
-      COMSATS University Islamabad, Lahore Campus<br/>
-    </td>
-  </tr>
-</table>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=11ADF7&height=2" width="100%"/>
-
-<br>
-
-##  Projects
-
-<table border="0" cellspacing="0" cellpadding="12">
-  <tr>
-    <td>
-      <strong>📦 <a href="https://github.com/hananqaisar-commits/Smart_Inventory_System">Smart Inventory System</a></strong><br/>
-      A full-featured desktop inventory management app built with Java & JavaFX. Features a clean GUI with real-time dashboard charts, user authentication, smart stock alerts, and full CRUD operations with search, filter, and export capabilities.<br/><br/>
-       <img src="https://img.shields.io/badge/Latest-v1.1-11ADF7?style=flat-square"/>&nbsp;
-      <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>&nbsp;
-      <img src="https://img.shields.io/badge/JavaFX-GUI-007396?style=flat-square&logo=java&logoColor=white"/>&nbsp;
-      <img src="https://img.shields.io/badge/Features-Dashboard%20%7C%20Auth%20%7C%20Reports-11ADF7?style=flat-square"/>
-    </td>
-  </tr>
-
-  <tr>
-    <td>
-      <strong>🔓 <a href="https://github.com/hananqaisar-commits/NovaUnlock">NovaUnlock</a></strong><br/>
-      A smart face unlock system for Linux login and lock screens. NovaUnlock delivers fast, private, and camera-based authentication with a polished interface, desktop integration for GNOME and KDE, experimental GDM greeter support, and improved installer compatibility including automatic Wayland detection and X11 setup assistance.<br/><br/>
-      <img src="https://img.shields.io/badge/Latest-v5.3-11ADF7?style=flat-square"/>&nbsp;
-      <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black"/>&nbsp;
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>&nbsp;
-      <img src="https://img.shields.io/badge/Features-Face%20Unlock%20%7C%20GNOME%20%7C%20KDE-11ADF7?style=flat-square"/>
-    </td>
-  </tr>
-</table>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=11ADF7&height=2" width="100%"/>
-
-<br>
-
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:11ADF718,100:0d1117&height=56&text=GitHub%20Stats&fontColor=11ADF7&fontSize=20&fontAlignY=72&fontAlign=18" width="100%"/>
-
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=hananqaisar-commits&theme=tokyonight&hide_border=true&border_radius=16" width="68%"/>
+  <img src="./profile-art/hanan.svg" width="100%" alt="Hanan Qaisar • Software Engineer • Lahore, Pakistan">
 </p>
 
-<table align="center" width="96%" border="0" cellspacing="0" cellpadding="6">
-  <tr>
-    <td width="50%">
-      <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=hananqaisar-commits&show_icons=true&count_private=true&locale=en&theme=tokyonight&hide_border=true&border_radius=16" width="100%"/>
-    </td>
-    <td width="50%">
-      <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs?username=hananqaisar-commits&langs_count=10&show_icons=true&locale=en&theme=tokyonight&hide_border=true&border_radius=16" width="100%"/>
-    </td>
-  </tr>
-</table>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=soft&color=0:11ADF720,100:0d1117&height=68&text=Connect&fontColor=11ADF7&fontSize=20&fontAlignY=60&fontAlign=13&desc=let%27s%20build%20something%20together&descColor=8b949e&descSize=11&descAlignY=85&descAlign=13"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=soft&color=0:11ADF730,100:f6f8fa&height=68&text=Connect&fontColor=0550ae&fontSize=20&fontAlignY=60&fontAlign=13&desc=let%27s%20build%20something%20together&descColor=656d76&descSize=11&descAlignY=85&descAlign=13"/>
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:11ADF720,100:0d1117&height=68&text=Connect&fontColor=11ADF7&fontSize=20&fontAlignY=60&fontAlign=13" width="100%"/>
-</picture>
+I like tracing a request from the first packet in Wireshark to the SQL query it triggers. That’s where my interests in **backend engineering, networking, and cybersecurity** meet.
 
-<p align="center">
-  <a href="https://github.com/hananqaisar-commits" target="_blank">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/ffffff"/>
-      <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/github/181717"/>
-      <img src="https://cdn.simpleicons.org/github/181717" height="40" alt="GitHub"/>
-    </picture>
-  </a>&nbsp;&nbsp;&nbsp;
-  <a href="mailto:hananqaisar316@gmail.com" target="_blank">
-    <img src="https://cdn.simpleicons.org/gmail/EA4335" height="40" alt="Gmail"/>
-  </a>&nbsp;&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/hanan-qaisar-22b0b6368/" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" height="40" alt="LinkedIn"/>
-  </a>&nbsp;&nbsp;&nbsp;
-  <a href="https://www.instagram.com/hanan.qaisar?igsh=YTVwb2cwNG44aXp5" target="_blank">
-    <img src="https://cdn.simpleicons.org/instagram/FF0069" height="40" alt="Instagram"/>
-  </a>&nbsp;&nbsp;&nbsp;
-  <a href="https://twitter.com/hanan_qa316" target="_blank">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/x/ffffff"/>
-      <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/x/000000"/>
-      <img src="https://cdn.simpleicons.org/x/000000" height="40" alt="X"/>
-    </picture>
-  </a>&nbsp;&nbsp;&nbsp;
-  <a href="https://www.fiverr.com/hananqaisar316/buying?source=avatar_menu_profile" target="_blank">
-    <img src="https://cdn.simpleicons.org/fiverr/1DBF73" height="40" alt="Fiverr"/>
-  </a>
+I’m a fourth-semester **BS Software Engineering** student at COMSATS University Islamabad, Lahore Campus, and an open-source contributor to [XERJ](https://hub.xerj.org/).
 
-<br/>
+**[LinkedIn](https://www.linkedin.com/in/hanan-qaisar-22b0b6368/)** · **[Email](mailto:hananqaisar316@gmail.com)** · [Repositories](https://github.com/hananqaisar-commits?tab=repositories)
 
-<div align="center">
-  <sub><i>"Whatever is Easy is Hard, Whatever is Hard is Easy"</i>&nbsp; · &nbsp;<b>Hanan Qaisar</b></sub>
-</div>
+## Client work
 
-<br/>
+<a href="https://axxistravel.com/"><img src="./profile-art/axxis.svg" width="100%" alt="Axxis Travels • United Kingdom"></a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:11ADF7,100:0d1117&height=100&section=footer" width="100%"/>
+I built and deployed the website for **Axxis Travels**, a UK travel agency. Travellers can compare Umrah packages by departure airport and hotel rating or [request a flight quote](https://axxistravel.com/flights/) for their group.
+
+`PHP` `JavaScript` `HTML` `CSS`
+
+[axxistravel.com](https://axxistravel.com/) · [axxistravel.co.uk](https://axxistravel.co.uk/)
+
+## Selected projects
+
+<img align="right" width="16%" src="./profile-art/database.svg" alt="">
+
+### CloudCoreDB
+
+For my database course, I modeled how a cloud provider allocates resources. In the simulator, a virtual machine request reserves CPU, memory, and storage in Lahore, Islamabad, or Karachi and generates an invoice.
+
+The local version uses **MySQL stored procedures**. The demo runs on Render and uses **PostgreSQL** on Supabase.
+
+`Python` `FastAPI` `JavaScript` `Vite`
+
+**[Live demo](https://cloudcoredb.onrender.com/)** · [Source](https://github.com/hananqaisar-commits/cloudcoredb) · [Screenshot](https://github.com/hananqaisar-commits/cloudcoredb/blob/main/docs/screenshots/dashboard.png)
+
+<img align="right" width="16%" src="./profile-art/sorting.svg" alt="">
+
+### STEM Studio
+
+**National finalist · Alibaba Cloud AI Hackathon Pakistan 2026**
+
+I led the design of our team’s algorithm visualizer and worked on its interface and sign-in system. Students can pause a sort, inspect a swap, and ask Octa, our AI tutor, to explain the matching line of code.
+
+`React` `TypeScript` `Python` `FastAPI`
+
+**[Open STEM Studio](https://stem-studio-one.vercel.app/)** · [Source code](https://github.com/hananqaisar-commits/STEM-Studio)
+
+<img align="right" width="16%" src="./profile-art/face.svg" alt="">
+
+### Linux FaceLock
+
+I wanted to unlock my Linux desktop with a glance. FaceLock matches webcam images locally and uses PAM to handle login and screen unlock on GNOME and KDE.
+
+`Python` `OpenCV` `Linux PAM` · <sub>Private</sub>
+
+<img align="right" width="16%" src="./profile-art/inventory.svg" alt="">
+
+### Smart Inventory System
+
+I built **NexStock**, a JavaFX point-of-sale app, for my Java OOP course. Each sale updates the stock count so managers can track low-stock items and export sales reports.
+
+`Java 21` `JavaFX` `Maven` `OOP`
+
+**[Source code](https://github.com/hananqaisar-commits/Smart_Inventory_System)** · [App screenshots](https://github.com/hananqaisar-commits/Smart_Inventory_System#-application-screenshots)
+
+## Networking lab
+
+Linux is my daily driver. I use Cisco Packet Tracer for routing and switching labs. When a ping fails, I check the ARP and ICMP traffic in Wireshark to find out where the connection broke down.
+
+<details>
+<summary><strong>Languages and tools</strong></summary>
+
+| Area | Technologies |
+| --- | --- |
+| Programming | Python, Java, C, C++, C#, JavaScript, TypeScript, PHP, Bash |
+| Applications | FastAPI, React, JavaFX, HTML, CSS |
+| Databases | MySQL, PostgreSQL, SQL Server |
+| Networking | TCP/IP, VLANs, routing, switching, Wireshark, Cisco Packet Tracer, Nmap |
+| Development | Linux, Git, Docker, VS Code, IntelliJ IDEA |
+
+[Pull requests](https://github.com/search?q=is%3Apr+author%3Ahananqaisar-commits&type=pullrequests) on GitHub
+
+</details>
+
+---
+
+**[hananqaisar316@gmail.com](mailto:hananqaisar316@gmail.com)**<br>
+[LinkedIn](https://www.linkedin.com/in/hanan-qaisar-22b0b6368/) · [X](https://x.com/hanan_qa316) · [Instagram](https://www.instagram.com/hanan.qaisar/) · [Fiverr](https://www.fiverr.com/hananqaisar316)
+
+<sub><i>“Whatever is Easy is Hard, Whatever is Hard is Easy”</i></sub>
